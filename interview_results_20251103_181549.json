@@ -1,0 +1,86 @@
+{
+  "evaluation": {
+    "overall_score": 3.5,
+    "answer_quality_score": 4,
+    "communication_score": 4,
+    "nonverbal_score": 3,
+    "strengths": [
+      "Mention of relevant AI/ML coursework and projects.",
+      "Attempted to answer technical questions."
+    ],
+    "weaknesses": [
+      "Complete lack of response to the first technical question.",
+      "Vague and uninformative response to the second technical question.",
+      "Incoherent and nonsensical response to the coding question.",
+      "Extremely poor non-verbal cues, indicating a lack of engagement and focus (100% gaze down, minimal posture correction).",
+      "No demonstration of problem-solving or technical depth.",
+      "Inability to articulate technical concepts or provide practical examples."
+    ],
+    "detailed_feedback": "The candidate's performance in this interview was significantly below expectations. For the first technical question regarding KNN feature selection and overfitting/underfitting, there was no answer provided, which is a critical omission. The response to the second question about real-time video processing was extremely vague ('Yeah, I have done it. No problem in that....') and did not provide any specific challenges or strategies, failing to demonstrate any depth of understanding or experience. The candidate's response to the coding question was entirely nonsensical ('Datastatt Kerry...'), indicating a complete inability to process or respond to a straightforward coding task. The non-verbal monitoring data is also highly concerning, with 100% gaze down, minimal posture correction, and no hand movements, suggesting a complete lack of engagement, confidence, or focus on the interview. While the resume shows relevant coursework and internship experience, the interview performance did not validate this experience. The candidate's technical understanding and communication skills are severely lacking based on these responses.",
+    "recommendations": [
+      "Thoroughly review and practice answering technical questions, especially those related to core concepts mentioned in their resume.",
+      "Develop the ability to articulate technical challenges and solutions with specific examples.",
+      "Practice coding exercises and data manipulation tasks to improve problem-solving and implementation skills.",
+      "Work on interview presence, including maintaining eye contact, adopting a correct posture, and engaging with the interviewer.",
+      "Seek opportunities to explain technical concepts clearly and concisely."
+    ],
+    "final_verdict": "Needs Improvement. Significant gaps in technical knowledge, communication, and interview presence. Not recommended for the next round without substantial improvement."
+  },
+  "interview_data": [
+    {
+      "question": "You mention leading the development of AI models for Real Estate and GIS initiatives, specifically using KNN for price prediction and YOLOv8 for segmentation. Can you elaborate on the challenges you faced in selecting the right features for your KNN model and how you addressed potential issues like overfitting or underfitting in its training?",
+      "answer": "[No answer provided]",
+      "monitoring": {
+        "gaze": {
+          "center": 0,
+          "left": 0,
+          "right": 0,
+          "down": 3
+        },
+        "posture": {
+          "correct": 0,
+          "incorrect": 3
+        },
+        "hand_movements": 0,
+        "frames_analyzed": 3
+      }
+    },
+    {
+      "question": "For your \"Career Mentor\" project, you integrated computer vision models to monitor non-verbal cues. Describe the specific challenges you encountered when processing video streams or images for real-time analysis of posture and eye position, and what strategies you employed to ensure efficiency and accuracy.",
+      "answer": "Yeah, I have done it. No problem in that.",
+      "monitoring": {
+        "gaze": {
+          "center": 0,
+          "left": 0,
+          "right": 0,
+          "down": 39
+        },
+        "posture": {
+          "correct": 7,
+          "incorrect": 32
+        },
+        "hand_movements": 0,
+        "frames_analyzed": 40
+      }
+    },
+    {
+      "question": "Given a dataset of house prices and their corresponding features (e.g., square footage, number of bedrooms, location), write a Python function that takes this dataset as input and returns the median house price. Assume the dataset is provided as a list of dictionaries.",
+      "answer": "Datastatt Kerry",
+      "monitoring": {
+        "gaze": {
+          "center": 0,
+          "left": 0,
+          "right": 0,
+          "down": 44
+        },
+        "posture": {
+          "correct": 9,
+          "incorrect": 35
+        },
+        "hand_movements": 0,
+        "frames_analyzed": 44
+      }
+    }
+  ],
+  "timestamp": "2025-11-03T18:15:49.966812"
+}
